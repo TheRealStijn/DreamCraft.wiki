@@ -1,0 +1,1 @@
+Wij zijn DreamCraft, een jong enthousiast team die een leuke server voor jullie in elkaar willen zetten! Bekijk onze discord voor meer informatie, Link: SOON
